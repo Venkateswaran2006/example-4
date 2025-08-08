@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      padding: 10px;
+    }
+
+    .gallery img {
+      width: 60%;
+      height: auto;
+    }
+
+    @media (max-width: 600px) {
+      .gallery {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+  </style>
+</head>
+<body>
+<div>
+  <h3 style="color: rgb(16, 45, 240);"><i>Question No:4 "Build a responsive image gallery with 2 columns onmobile and 4 on desktop."</i></h3>
+  <p style="color: rgb(16, 45, 240);"><i><b>Hint:</b> use CSS grid and media queries.</i></p>
+  <hr>
+  <h5 style="color: green;"><i>Answer :</i></h5>
+    <div class="gallery">
+      <img src="ex4.jpg" alt="1">
+      <img src="ex4.jpg" alt="2">
+      <img src="ex4.jpg" alt="3">
+      <img src="ex4.jpg" alt="4">
+    </div>
+</div>
+  
+
+</body>
+</html>
